@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personality House | The Garden</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="room-garden">
+
+  <header class="house-title">
+    <a href="index.html">Personality House</a>
+  </header>
+
+  <main class="scene">
+    <div class="scene-art" aria-hidden="true"><div class="hill hill-1"></div><div class="hill hill-2"></div></div>
+
+    <section class="story">
+      <h2 class="room-name">The Garden</h2>
+      <p>As you finish eating, a wall of the dining room slowly opens to reveal an enchanted garden. Glowing lights drift between the flowers, and a small sign near the entrance says: <span class="voice">&ldquo;Stay as long as you like.&rdquo;</span></p>
+
+      <div class="garden-bed" title="Click to plant a flower"></div>
+      <p class="garden-note"></p>
+      <button class="small-button clear-garden" type="button">Clear my garden</button>
+
+      <h3 class="prompt">What do you do?</h3>
+      <nav class="choices">
+        <a class="choice" href="PortalB.html">Look around for a bit, then move on to explore the rest of the house.</a>
+        <a class="choice" href="PortalB.html">Stay a while and enjoy the garden.</a>
+      </nav>
+    </section>
+  </main>
+
+  <button class="sound-toggle" type="button">&#9834; Music: off</button>
+
+  <!-- Music library -->
+  <script src="https://unpkg.com/tone@14.8.49/build/Tone.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

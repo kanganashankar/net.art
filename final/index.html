@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personality House | The Arrival</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="room-arrival">
+
+  <header class="house-title">
+    <a href="index.html">Personality House</a>
+  </header>
+
+  <main class="scene">
+    <div class="scene-art" aria-hidden="true"><div class="sun"></div><div class="hill hill-1"></div><div class="hill hill-2"></div></div>
+
+    <section class="story">
+      <h1 class="room-name">The Arrival</h1>
+      <p>You arrive at a strange house and find two doors.</p>
+
+      <nav class="doors">
+        <a class="door door-a" href="clockRoom.html">
+          <span class="door-shape"><span class="door-clock"></span></span>
+          <span class="door-label">Door A</span>
+          <span class="door-text">A deep blue door with a shiny brass handle. Above it, a small clock ticks backward.</span>
+        </a>
+        <a class="door door-b" href="diningRoom.html">
+          <span class="door-shape"><span class="door-vines">&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;&#127807;</span></span>
+          <span class="door-label">Door B</span>
+          <span class="door-text">A dark red door covered in thin vines. From the other side, you hear faint humming.</span>
+        </a>
+      </nav>
+
+      <h2 class="prompt">Which door do you go through?</h2>
+    </section>
+  </main>
+
+  <button class="sound-toggle" type="button">&#9834; Music: off</button>
+
+  <!-- Music library -->
+  <script src="https://unpkg.com/tone@14.8.49/build/Tone.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
